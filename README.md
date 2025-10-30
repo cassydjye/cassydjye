@@ -27,6 +27,3 @@
 
 ## 😄 Pronouns
 - She/Her  
-
-## ⚡ Fun fact
-- I live on an island 🏝️ which makes me both creative and resourceful 🌊  
